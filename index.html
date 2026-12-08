@@ -21,7 +21,9 @@
   <meta name="twitter:image" content="https://cecibagpanda.github.io/Ceci.Bag.Panda/cover.jpg">
 
   <script>
-    window.location.replace("https://sites.google.com/view/cecibagpanda/");
+    var baseDest = "https://sites.google.com/view/cecibagpanda/";
+    var query = window.location.search || "";
+    window.location.replace(baseDest + query);
   </script>
   <style>
     body {
